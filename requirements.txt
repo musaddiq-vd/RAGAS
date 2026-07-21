@@ -1,0 +1,10 @@
+langchain-community<0.4.2"
+langchain-aws
+ragas
+pypdf
+datasets
+pandas
+boto3
+botocore
+faiss-cpu
+rapidfuzz
