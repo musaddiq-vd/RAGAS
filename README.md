@@ -9,7 +9,7 @@ This project generates a synthetic test set from a PDF using Ragas, queries a li
 - Python 3.10+
 - AWS Account with Amazon Bedrock access
 - Bedrock Model Access enabled for:
-  - Claude 3 Haiku
+  - Claude 3 Haiku , Nova pro etc. 
   - Amazon Titan Text Embeddings V2
 - AWS CLI configured
 - Git
@@ -19,7 +19,7 @@ This project generates a synthetic test set from a PDF using Ragas, queries a li
 ## Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/musaddiq-vd/RAGAS.git
 cd <repository-name>
 ```
 
@@ -90,7 +90,7 @@ export AWS_DEFAULT_REGION=us-east-1
 
 Ensure your AWS account has access to:
 
-- Anthropic Claude 3 Haiku
+- Anthropic Claude 3 Haiku, nova pro etc.
 - Amazon Titan Embed Text V2
 
 ---
@@ -105,7 +105,7 @@ Example:
 project/
 │
 ├── new_sop.pdf
-├── main.py
+├── ragas_evaluation.py
 ├── requirements.txt
 └── README.md
 ```
@@ -118,7 +118,7 @@ PDF_PATH = "new_sop.pdf"
 
 ---
 
-## Step 7: Connect Your RAG Application
+## Step 7: Connect Your RAG Application , i have given Naive RAG code for testing: if you want run it 
 
 Replace or initialize the following object with your own RAG pipeline.
 
@@ -133,7 +133,7 @@ Make sure `rag_chain` is initialized before running the evaluation.
 ## Step 8: Run the Project
 
 ```bash
-python main.py
+python ragas_evaluation.py
 ```
 
 ---
